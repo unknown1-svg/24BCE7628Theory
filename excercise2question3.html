@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+
+    <style>
+        body {
+            background-color: #ffddd2;
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            background-color: #f5f7f8;
+            width: 370px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 5px solid white;
+            border-radius: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h3 {
+            color: #444;
+            font-weight: normal;
+            font-size: 16px;
+        }
+
+        /* Green numbered circles */
+        .number {
+            display: inline-block;
+            background-color: #4bc978;
+            color: white;
+            width: 16px;
+            height: 16px;
+            line-height: 16px;
+            text-align: center;
+            border-radius: 50%;
+            font-size: 12px;
+            margin-right: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+            background-color: #e8eeee;
+            border: none;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-bottom: 8px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #4bc978;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <form>
+
+        <h2>Sign Up</h2>
+
+        <h3>
+            <span class="number">1</span>
+            Your Basic Info
+        </h3>
+
+        <!-- Name -->
+        <label>Name:</label><br>
+        <input type="text" name="name">
+
+        <!-- Email -->
+        <label>Email:</label><br>
+        <input type="email" name="email">
+
+        <!-- Password -->
+        <label>Password:</label><br>
+        <input type="password" name="password">
+
+        <!-- Age -->
+        <label>Age:</label><br>
+
+        <input type="radio" name="age" value="under13">
+        Under 13
+        <br>
+
+        <input type="radio" name="age" value="over13">
+        Over 13
+
+        <h3>
+            <span class="number">2</span>
+            Your Profile
+        </h3>
+
+        <!-- Bio -->
+        <label>Bio:</label><br>
+        <textarea name="bio" rows="4"></textarea>
+
+        <!-- Job Role -->
+        <label>Job Role:</label><br>
+
+        <select name="job">
+            <option>Front-End Developer</option>
+            <option>Back-End Developer</option>
+            <option>Full Stack Developer</option>
+            <option>Designer</option>
+        </select>
+
+        <!-- Interests -->
+        <label>Interests:</label><br>
+
+        <input type="checkbox" name="interest" value="development">
+        Development
+        <br>
+
+        <input type="checkbox" name="interest" value="design">
+        Design
+        <br>
+
+        <input type="checkbox" name="interest" value="business">
+        Business
+
+        <br><br>
+
+        <!-- Sign Up Button -->
+        <input type="submit" value="Sign Up">
+
+    </form>
+
+</body>
+</html>
